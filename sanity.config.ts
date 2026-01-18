@@ -1,15 +1,15 @@
-import {defineConfig} from 'sanity'
-import {structureTool} from 'sanity/structure'
-import {visionTool} from '@sanity/vision'
-import {schemaTypes} from './schemaTypes'
+
+import { defineConfig } from 'sanity'
+import { structureTool } from 'sanity/structure'
+import { visionTool } from '@sanity/vision'
+import { schemaTypes } from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
-  title: 'gym-fitness',
+  title: 'Fitness Blog',
 
-  projectId: 'g0kx6nor',
+ projectId: 'g0kx6nor',
   dataset: 'production',
-
   plugins: [structureTool(), visionTool()],
 
   schema: {
